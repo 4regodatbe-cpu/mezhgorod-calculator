@@ -1,0 +1,1538 @@
+[
+ {
+  "id": "01-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "be7fcf872636749241315968a089c1d09c888bc84b062be86a0ac188cf453b53"
+ },
+ {
+  "candidate": [],
+  "id": "01-fast",
+  "before": "priced",
+  "oldRub": 620,
+  "after": "estimated",
+  "rub": 620,
+  "known": 620,
+  "issues": [],
+  "products": [
+   [
+    "Maryanskaya>Varenikovskaya",
+    620
+   ]
+  ],
+  "sha": "0c936ba6fe43727e05e790be794359bfa270f43ffa063272215c2785d579bb37"
+ },
+ {
+  "id": "02-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "b58063314605af521ddee5e5787a5297b255b93b223b6ed0bd5531b6decdc3ec"
+ },
+ {
+  "id": "02-fast",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "1b0037291c434ee60c251c1d0c906133caa2d1a2a8cdbbb4c91f82b80a6c0d39"
+ },
+ {
+  "candidate": [],
+  "id": "02-paid",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "estimated",
+  "rub": 415,
+  "known": 415,
+  "issues": [],
+  "products": [
+   [
+    "Maryanskaya>Slavyansk",
+    415
+   ]
+  ],
+  "sha": "4a59cca793f689a1a717b8440a8c0b49b982d9d069333aabeff0087d85bf6e6e"
+ },
+ {
+  "id": "03-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "62c60c14c2bf754a1f2d46cb83a9bc8111a7a8b419e0e52d7b9fc2b7d19636ac"
+ },
+ {
+  "id": "03-fast",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "8d4016f1a572ca4922a0a8b565863a8635d597bc71d6978ce2e038be2d4567de"
+ },
+ {
+  "candidate": [],
+  "id": "03-paid",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "estimated",
+  "rub": 415,
+  "known": 415,
+  "issues": [],
+  "products": [
+   [
+    "Maryanskaya>Slavyansk",
+    415
+   ]
+  ],
+  "sha": "f5310ded4e3ab7f52416bf30ee495c7c7123f885f363a803ff53fea9409f784d"
+ },
+ {
+  "id": "04-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "e19a418c7a00d0f5fac6353c6a5cc9884a73ca82fecb67ba26ec1652408626cf"
+ },
+ {
+  "candidate": [],
+  "id": "04-fast",
+  "before": "priced",
+  "oldRub": 850,
+  "after": "estimated",
+  "rub": 850,
+  "known": 850,
+  "issues": [],
+  "products": [
+   [
+    "1223",
+    400
+   ],
+   [
+    "1184",
+    300
+   ],
+   [
+    "1093",
+    150
+   ]
+  ],
+  "sha": "c80b0f6de998b7b9bff5e051e5a92d50683db81ef41f885b8fa75235620fa0b8"
+ },
+ {
+  "id": "05-avoid",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "baf2aec066961766973cba561605e11cb3de4bce78a416a3e5024c599bfb87ed"
+ },
+ {
+  "id": "05-avoid2",
+  "before": "free",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "1f6bab93ce0cb3a5091e6178a0e17a75da58fa4ba33f97dc9c467d5119fc90c6"
+ },
+ {
+  "candidate": [],
+  "id": "05-fast",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "estimated",
+  "rub": 3060,
+  "known": 3060,
+  "issues": [],
+  "products": [
+   [
+    "1223",
+    400
+   ],
+   [
+    "1184",
+    300
+   ],
+   [
+    "1093",
+    150
+   ],
+   [
+    "1046",
+    380
+   ],
+   [
+    "911",
+    200
+   ],
+   [
+    "803",
+    560
+   ],
+   [
+    "636",
+    570
+   ],
+   [
+    "620",
+    180
+   ],
+   [
+    "545-b",
+    180
+   ],
+   [
+    "545-a",
+    140
+   ]
+  ],
+  "sha": "af4dc88accba06581255eb93283db7b71d42d87ed44c54be525171a1241592cb"
+ },
+ {
+  "id": "06-avoid",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "44194741bcf661cd697734ad61dd2105203bf9730e472f92dc10bf8425f52733"
+ },
+ {
+  "id": "06-avoid2",
+  "before": "free",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "976cf904fed6b1b6fcb10ac932f0b203374f0a1fade8ac8eb43ed5c35d4da20b"
+ },
+ {
+  "candidate": [],
+  "id": "06-fast",
+  "before": "priced",
+  "oldRub": 5040,
+  "after": "estimated",
+  "rub": 5040,
+  "known": 5040,
+  "issues": [],
+  "products": [
+   [
+    "1223",
+    400
+   ],
+   [
+    "1184",
+    300
+   ],
+   [
+    "1093",
+    150
+   ],
+   [
+    "1046",
+    380
+   ],
+   [
+    "911",
+    200
+   ],
+   [
+    "803",
+    560
+   ],
+   [
+    "636",
+    570
+   ],
+   [
+    "620",
+    180
+   ],
+   [
+    "545-b",
+    180
+   ],
+   [
+    "545-a",
+    140
+   ],
+   [
+    "515",
+    150
+   ],
+   [
+    "mixed",
+    230
+   ],
+   [
+    "339",
+    370
+   ],
+   [
+    "322",
+    260
+   ],
+   [
+    "228",
+    260
+   ],
+   [
+    "133",
+    400
+   ],
+   [
+    "71",
+    310
+   ]
+  ],
+  "sha": "10ac4efc164e8fa341fa6ddb144f3f5a2483a7322579f6105d29379eff23e374"
+ },
+ {
+  "candidate": [],
+  "id": "07-fast",
+  "before": "priced",
+  "oldRub": 10464,
+  "after": "partial",
+  "rub": null,
+  "known": 8964,
+  "issues": [
+   "service_lane:339",
+   "head_exit_time_or_version",
+   "unresolved_gate:339"
+  ],
+  "products": [
+   [
+    "1223",
+    400
+   ],
+   [
+    "1184",
+    300
+   ],
+   [
+    "1093",
+    150
+   ],
+   [
+    "1046",
+    380
+   ],
+   [
+    "911",
+    200
+   ],
+   [
+    "803",
+    560
+   ],
+   [
+    "636",
+    570
+   ],
+   [
+    "620",
+    180
+   ],
+   [
+    "545-b",
+    180
+   ],
+   [
+    "545-a",
+    140
+   ],
+   [
+    "515",
+    150
+   ],
+   [
+    "mixed",
+    230
+   ],
+   [
+    "322",
+    260
+   ],
+   [
+    "228",
+    260
+   ],
+   [
+    "133",
+    400
+   ],
+   [
+    "71",
+    310
+   ],
+   [
+    "zsd",
+    300
+   ],
+   [
+    "p58>p679",
+    3900
+   ],
+   [
+    "m11-tail",
+    94
+   ]
+  ],
+  "sha": "f2ab669b08a69be0b90447d340fc4fc3f11e4877564d540c5c0dec41948933a1"
+ },
+ {
+  "id": "07-via",
+  "before": "free+free",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "7895a005396e8a7a09c1732c71142b3e89cef3118a4a54d239b66f14bc7e5833"
+ },
+ {
+  "id": "09-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "d3b432cffe137f3cc786a9a976898008a6b8dbed26c21ece5bbe09e66c025842"
+ },
+ {
+  "candidate": [],
+  "id": "09-fast",
+  "before": "priced",
+  "oldRub": 800,
+  "after": "estimated",
+  "rub": 800,
+  "known": 800,
+  "issues": [],
+  "products": [
+   [
+    "Maryanskaya>Temryuk",
+    800
+   ]
+  ],
+  "sha": "79fdc52c7f8759c0e1149a2ad748c16a9a10ee425125fd2e4860cfcb506650c6"
+ },
+ {
+  "id": "10-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "69ee89a4614a72ca1923369dc7f91f1fe9a2ab74ac727c3e54547f89d8faa15d"
+ },
+ {
+  "candidate": [],
+  "id": "10-fast",
+  "before": "priced",
+  "oldRub": 620,
+  "after": "estimated",
+  "rub": 620,
+  "known": 620,
+  "issues": [],
+  "products": [
+   [
+    "Varenikovskaya>Maryanskaya",
+    620
+   ]
+  ],
+  "sha": "e942e33c387855d320f419f2e48e7604a46503550bc98199f83711e75acbec57"
+ },
+ {
+  "id": "14-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "4a4c80f46b28bf9f142e23ce2ee558ce9c1b37a9e34928de8ca37bb3844994fa"
+ },
+ {
+  "candidate": [],
+  "id": "14-fast",
+  "before": "priced",
+  "oldRub": 1880,
+  "after": "estimated",
+  "rub": 1880,
+  "known": 1880,
+  "issues": [],
+  "products": [
+   [
+    "1223",
+    400
+   ],
+   [
+    "1184",
+    300
+   ],
+   [
+    "1093",
+    150
+   ],
+   [
+    "dzok-46",
+    410
+   ],
+   [
+    "Varenikovskaya>Maryanskaya",
+    620
+   ]
+  ],
+  "sha": "a374e4e26d3b7c961719672358a25e87f89562a47c61a0f483a96317f0b31f82"
+ },
+ {
+  "id": "20-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "e76ca8cea21ac879ecc337faea56aa51d3776a80f2d6d16a0aec575ab7542088"
+ },
+ {
+  "id": "20-fast",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "c235ba8f9c9362af0d4e86ad1819f64d3afa3ca4bc2ce43a80e1da34d85610b7"
+ },
+ {
+  "candidate": [],
+  "id": "20-paid",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "estimated",
+  "rub": 415,
+  "known": 415,
+  "issues": [],
+  "products": [
+   [
+    "Slavyansk>Maryanskaya",
+    415
+   ]
+  ],
+  "sha": "07d6f2ae15a51e18033d06ef0e586f2883dfeae32943e0b30b6b36a9bac6eea9"
+ },
+ {
+  "id": "30-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "6fb254052e5c37919cd8000c4207abcc11bcaf0dabb6c6380ca939e518d0ece0"
+ },
+ {
+  "id": "30-fast",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "bdc55e7ab2792074f6485fbb91ab75eeb21fff58a673e9b4c13150d1ffb2a6d6"
+ },
+ {
+  "candidate": [],
+  "id": "30-paid",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "estimated",
+  "rub": 415,
+  "known": 415,
+  "issues": [],
+  "products": [
+   [
+    "Slavyansk>Maryanskaya",
+    415
+   ]
+  ],
+  "sha": "0cf4e2fbb78c76e138cead2c8f1e4e55731bef510f1bd647748a61e76675bccf"
+ },
+ {
+  "id": "35-avoid",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "d0165802f4b343f1a7823bc767aedc33b9476931d4d32db5beedb7f38f2df9f9"
+ },
+ {
+  "id": "35-avoid2",
+  "before": "free",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "f2ae0cb717d283f13802e572b77d7e69996c9593d225bd79d151855399221814"
+ },
+ {
+  "candidate": [],
+  "id": "35-fast",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "estimated",
+  "rub": 3060,
+  "known": 3060,
+  "issues": [],
+  "products": [
+   [
+    "1223",
+    400
+   ],
+   [
+    "1184",
+    300
+   ],
+   [
+    "1093",
+    150
+   ],
+   [
+    "1046",
+    380
+   ],
+   [
+    "911",
+    200
+   ],
+   [
+    "803",
+    560
+   ],
+   [
+    "636",
+    570
+   ],
+   [
+    "620",
+    180
+   ],
+   [
+    "545-b",
+    180
+   ],
+   [
+    "545-a",
+    140
+   ]
+  ],
+  "sha": "8fdd7902671b86bc33028b0cc0bced9eff5f2aeec44f82086094eb58ce2f2df1"
+ },
+ {
+  "id": "40-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "2eb26ca4b3ab706cea976931cce9895949d515be617235382dab713c1f3cff81"
+ },
+ {
+  "candidate": [],
+  "id": "40-fast",
+  "before": "priced",
+  "oldRub": 850,
+  "after": "estimated",
+  "rub": 850,
+  "known": 850,
+  "issues": [],
+  "products": [
+   [
+    "1093",
+    150
+   ],
+   [
+    "1184",
+    300
+   ],
+   [
+    "1223",
+    400
+   ]
+  ],
+  "sha": "a942dba52925691806ae67bd9605fcd2581f46a838e0701490e20b60728ab788"
+ },
+ {
+  "id": "41-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "05bcd408af0ea1c767cd26655654e32a5ff0c5928e8ec79327c94a684a07c886"
+ },
+ {
+  "candidate": [],
+  "id": "41-fast",
+  "before": "priced",
+  "oldRub": 1880,
+  "after": "estimated",
+  "rub": 1880,
+  "known": 1880,
+  "issues": [],
+  "products": [
+   [
+    "1093",
+    150
+   ],
+   [
+    "1184",
+    300
+   ],
+   [
+    "1223",
+    400
+   ],
+   [
+    "dzok-46",
+    410
+   ],
+   [
+    "Maryanskaya>Varenikovskaya",
+    620
+   ]
+  ],
+  "sha": "0f7ac4f6c06cf4cfe8b0640722c0521e351c9dfa1bc793ba1dfab4c5ca4b22c5"
+ },
+ {
+  "id": "46-avoid",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "476fb83047cfde7d74a5244750a17b0292015bf49c9de37ab4eda8d8a090fbdb"
+ },
+ {
+  "id": "46-avoid2",
+  "before": "free",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "4eb99454343f5e3e781eefc8743ef48dfc56bf482d1b65abb7a5aee1955bce3f"
+ },
+ {
+  "candidate": [],
+  "id": "46-fast",
+  "before": "priced",
+  "oldRub": 4190,
+  "after": "estimated",
+  "rub": 4190,
+  "known": 4190,
+  "issues": [],
+  "products": [
+   [
+    "1046",
+    380
+   ],
+   [
+    "911",
+    200
+   ],
+   [
+    "803",
+    560
+   ],
+   [
+    "636",
+    570
+   ],
+   [
+    "620",
+    180
+   ],
+   [
+    "545-b",
+    180
+   ],
+   [
+    "545-a",
+    140
+   ],
+   [
+    "515",
+    150
+   ],
+   [
+    "mixed",
+    230
+   ],
+   [
+    "339",
+    370
+   ],
+   [
+    "322",
+    260
+   ],
+   [
+    "228",
+    260
+   ],
+   [
+    "133",
+    400
+   ],
+   [
+    "71",
+    310
+   ]
+  ],
+  "sha": "7c83283fa0379df3575a4645fb335f6826af195d7277e3684b78816f50598ddd"
+ },
+ {
+  "id": "48-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "b955dad61ee4b1e445d047ac45c0187057567b4268db9d7b552b3dea1d584436"
+ },
+ {
+  "candidate": [],
+  "id": "48-fast",
+  "before": "priced",
+  "oldRub": 850,
+  "after": "estimated",
+  "rub": 850,
+  "known": 850,
+  "issues": [],
+  "products": [
+   [
+    "1093",
+    150
+   ],
+   [
+    "1184",
+    300
+   ],
+   [
+    "1223",
+    400
+   ]
+  ],
+  "sha": "51e5a267ea1c2bcbb233755e8946cbb4f5ba2ec6aa0a8e5b04a78ae641144a19"
+ },
+ {
+  "id": "50-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "9b19b688b7c8f1e64ffa30cc0f4cd4ea1c7b260cf642e093d35943cc13e88611"
+ },
+ {
+  "candidate": [],
+  "id": "50-fast",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "estimated",
+  "rub": 3060,
+  "known": 3060,
+  "issues": [],
+  "products": [
+   [
+    "545-a",
+    140
+   ],
+   [
+    "545-b",
+    180
+   ],
+   [
+    "620",
+    180
+   ],
+   [
+    "636",
+    570
+   ],
+   [
+    "803",
+    560
+   ],
+   [
+    "911",
+    200
+   ],
+   [
+    "1046",
+    380
+   ],
+   [
+    "1093",
+    150
+   ],
+   [
+    "1184",
+    300
+   ],
+   [
+    "1223",
+    400
+   ]
+  ],
+  "sha": "c9d1c25d9aec91df4699e1a19d6afb1ce51e66c4a195ffb359066922caaf09a3"
+ },
+ {
+  "id": "60-avoid",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "1b5e8134a881ed1adae9321ca028f9560407957832aaf0f7451ffa2e3d16dec5"
+ },
+ {
+  "id": "60-avoid2",
+  "before": "free",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "3a4fc25227744036912f308fdeb2c0f120abafb39f59a50bfb307ddd23f70c7e"
+ },
+ {
+  "candidate": [],
+  "id": "60-fast",
+  "before": "priced",
+  "oldRub": 5040,
+  "after": "estimated",
+  "rub": 5040,
+  "known": 5040,
+  "issues": [],
+  "products": [
+   [
+    "71",
+    310
+   ],
+   [
+    "133",
+    400
+   ],
+   [
+    "228",
+    260
+   ],
+   [
+    "322",
+    260
+   ],
+   [
+    "339",
+    370
+   ],
+   [
+    "mixed",
+    230
+   ],
+   [
+    "515",
+    150
+   ],
+   [
+    "545-a",
+    140
+   ],
+   [
+    "545-b",
+    180
+   ],
+   [
+    "620",
+    180
+   ],
+   [
+    "636",
+    570
+   ],
+   [
+    "803",
+    560
+   ],
+   [
+    "911",
+    200
+   ],
+   [
+    "1046",
+    380
+   ],
+   [
+    "1093",
+    150
+   ],
+   [
+    "1184",
+    300
+   ],
+   [
+    "1223",
+    400
+   ]
+  ],
+  "sha": "fd10d5e91d546f9d8ff37e9cee8b89c782a329cc7bdc521e6c5bc9aebf51adda"
+ },
+ {
+  "id": "64-avoid",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "77cc09ce78a58c64a8759e13da6a7098ac9a2c2b0a9defb9dedaca5b17013d52"
+ },
+ {
+  "id": "64-avoid2",
+  "before": "free",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "c17c6aa3349f6793aad6fb12542f57f0f00589dd1dce4f189056532b7f869ef3"
+ },
+ {
+  "candidate": [],
+  "id": "64-fast",
+  "before": "priced",
+  "oldRub": 3810,
+  "after": "estimated",
+  "rub": 3810,
+  "known": 3810,
+  "issues": [],
+  "products": [
+   [
+    "71",
+    310
+   ],
+   [
+    "133",
+    400
+   ],
+   [
+    "228",
+    260
+   ],
+   [
+    "322",
+    260
+   ],
+   [
+    "339",
+    370
+   ],
+   [
+    "mixed",
+    230
+   ],
+   [
+    "515",
+    150
+   ],
+   [
+    "545-a",
+    140
+   ],
+   [
+    "545-b",
+    180
+   ],
+   [
+    "620",
+    180
+   ],
+   [
+    "636",
+    570
+   ],
+   [
+    "803",
+    560
+   ],
+   [
+    "911",
+    200
+   ]
+  ],
+  "sha": "0d6f858b570758dcf37ee1636f2dfdef2118ab7daeed88f5c7960f27c4e69f53"
+ },
+ {
+  "id": "67-avoid",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "e8e91013c6d50d9b821881bdf32a83a44b3de48a2a0edaffeabf7dc6e4bb0d67"
+ },
+ {
+  "id": "67-avoid2",
+  "before": "free",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "e8e91013c6d50d9b821881bdf32a83a44b3de48a2a0edaffeabf7dc6e4bb0d67"
+ },
+ {
+  "candidate": [],
+  "id": "67-fast",
+  "before": "priced",
+  "oldRub": 5724,
+  "after": "partial",
+  "rub": null,
+  "known": 3994,
+  "issues": [
+   "unmapped:933974870",
+   "unmapped:4336096017",
+   "head_exit_time_or_version"
+  ],
+  "products": [
+   [
+    "p58>p679",
+    3900
+   ],
+   [
+    "m11-tail",
+    94
+   ]
+  ],
+  "sha": "b547d2c89d66752afc3b4124c7feb38e7e0a8c5988a8bb63fe7dae6db5bb7eb1"
+ },
+ {
+  "id": "6a-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "a1e2d83e2856c7346ef88484a4ac005c82b35f4005f5879c3614d0ba3962b12c"
+ },
+ {
+  "id": "6a-avoid2",
+  "before": "free",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "a1e2d83e2856c7346ef88484a4ac005c82b35f4005f5879c3614d0ba3962b12c"
+ },
+ {
+  "candidate": [],
+  "id": "6a-fast",
+  "before": "priced",
+  "oldRub": 3513,
+  "after": "estimated",
+  "rub": 3513,
+  "known": 3513,
+  "issues": [],
+  "products": [
+   [
+    "m12",
+    3513
+   ]
+  ],
+  "sha": "c1d6e24593fa89a29b526d9039ae0ad272c204469a7c0d6425efe890dbfa81d6"
+ },
+ {
+  "candidate": [],
+  "id": "70-fast",
+  "before": "priced",
+  "oldRub": 10464,
+  "after": "partial",
+  "rub": null,
+  "known": 9074,
+  "issues": [
+   "unmapped:7556576329",
+   "head_exit_time_or_version"
+  ],
+  "products": [
+   [
+    "71",
+    310
+   ],
+   [
+    "133",
+    400
+   ],
+   [
+    "228",
+    260
+   ],
+   [
+    "339",
+    370
+   ],
+   [
+    "mixed",
+    230
+   ],
+   [
+    "515",
+    150
+   ],
+   [
+    "545-a",
+    140
+   ],
+   [
+    "545-b",
+    180
+   ],
+   [
+    "620",
+    180
+   ],
+   [
+    "636",
+    570
+   ],
+   [
+    "803",
+    560
+   ],
+   [
+    "911",
+    200
+   ],
+   [
+    "1046",
+    380
+   ],
+   [
+    "1093",
+    150
+   ],
+   [
+    "1184",
+    300
+   ],
+   [
+    "1223",
+    400
+   ],
+   [
+    "zsd",
+    300
+   ],
+   [
+    "p679>p58",
+    3900
+   ],
+   [
+    "m11-tail",
+    94
+   ]
+  ],
+  "sha": "6517c746630a572322eb291e620e0a574bbd7e5be4cd3f56b6fbcb7d751ee8e3"
+ },
+ {
+  "id": "70-via",
+  "before": "free+free",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "63764249ffd9c613e4fe6161723b8ed8877dfe7c4f980339a65f6b08eae86636"
+ },
+ {
+  "id": "76-avoid",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "5898a53285db60e1cd45bea3adc2cd9d2e1e790d0f24b69a26d5201f73f53652"
+ },
+ {
+  "id": "76-avoid2",
+  "before": "free",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "5898a53285db60e1cd45bea3adc2cd9d2e1e790d0f24b69a26d5201f73f53652"
+ },
+ {
+  "candidate": [
+   {
+    "key": "p679>p444",
+    "rub": 1440,
+    "position": 33231.865487444,
+    "id": "m11-main/0"
+   },
+   {
+    "key": "p444>p258",
+    "rub": 1080,
+    "position": 270687.69679306285,
+    "id": "m11-main/1"
+   },
+   {
+    "key": "p258>p58",
+    "rub": 1480,
+    "position": 459468.3056690037,
+    "id": "m11-main/2"
+   }
+  ],
+  "id": "76-fast",
+  "before": "unknown",
+  "oldRub": null,
+  "after": "partial",
+  "rub": null,
+  "known": 94,
+  "issues": [
+   "zsd_cash_scope:rvp64>pvp6",
+   "m11_verify_tickets",
+   "head_exit_time_or_version"
+  ],
+  "products": [
+   [
+    "m11-tail",
+    94
+   ]
+  ],
+  "sha": "e3660e233db7675339ed673c406d130b1a822d3e54d95300cd5d0f5b30a0143e"
+ },
+ {
+  "id": "84-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "79c369aa3ad21f11af5558fa8e577c948ff82ba13a87231bed79064ded9c1ec1"
+ },
+ {
+  "candidate": [],
+  "id": "84-fast",
+  "before": "priced",
+  "oldRub": 850,
+  "after": "estimated",
+  "rub": 850,
+  "known": 850,
+  "issues": [],
+  "products": [
+   [
+    "1223",
+    400
+   ],
+   [
+    "1184",
+    300
+   ],
+   [
+    "1093",
+    150
+   ]
+  ],
+  "sha": "f162d3bc34d859c162bb92a72e7fad93fd6526a792cddbab742c69312297c1a7"
+ },
+ {
+  "id": "90-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "80e5ffac1054f3a25d852be099a99d5e1d262b67f3238c82100c3763e31f2219"
+ },
+ {
+  "candidate": [],
+  "id": "90-fast",
+  "before": "priced",
+  "oldRub": 800,
+  "after": "estimated",
+  "rub": 800,
+  "known": 800,
+  "issues": [],
+  "products": [
+   [
+    "Temryuk>Maryanskaya",
+    800
+   ]
+  ],
+  "sha": "2adc1da72bd8dab807cb6ede89bb488bf06f8fb19dfe0afeb631c76108208430"
+ },
+ {
+  "id": "94-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "19e5cd667d5e328e91a61c9ad81a1610eaa4514805a72d360979eb0d9d8707de"
+ },
+ {
+  "candidate": [],
+  "id": "94-fast",
+  "before": "priced",
+  "oldRub": 2060,
+  "after": "estimated",
+  "rub": 2060,
+  "known": 2060,
+  "issues": [],
+  "products": [
+   [
+    "1223",
+    400
+   ],
+   [
+    "1184",
+    300
+   ],
+   [
+    "1093",
+    150
+   ],
+   [
+    "dzok-46",
+    410
+   ],
+   [
+    "Temryuk>Maryanskaya",
+    800
+   ]
+  ],
+  "sha": "9b134022e29243e0b82718a2baefe9a895d1662a40e452cec7b55efabf14a808"
+ },
+ {
+  "id": "a6-avoid",
+  "before": "free",
+  "oldRub": 0,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "6c37be9fe99f6d1a8b9b9bf2996f41963ddd3e3dc0948029388f188a3d477283"
+ },
+ {
+  "id": "a6-avoid2",
+  "before": "free",
+  "oldRub": null,
+  "after": "free",
+  "rub": 0,
+  "known": 0,
+  "issues": [],
+  "products": [],
+  "sha": "6c37be9fe99f6d1a8b9b9bf2996f41963ddd3e3dc0948029388f188a3d477283"
+ },
+ {
+  "candidate": [],
+  "id": "a6-fast",
+  "before": "priced",
+  "oldRub": 3513,
+  "after": "estimated",
+  "rub": 3513,
+  "known": 3513,
+  "issues": [],
+  "products": [
+   [
+    "m12",
+    3513
+   ]
+  ],
+  "sha": "f110d85eff6abb4a0bd5475f0884c010ee6ab8553adc470731948715c695e5b7"
+ }
+]

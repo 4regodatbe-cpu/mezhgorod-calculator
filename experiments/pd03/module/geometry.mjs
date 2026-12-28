@@ -23,7 +23,7 @@ export function joinChunks(parts){
  }
  return out
 }
-function project(a,b,p){
+export function project(a,b,p){
  const scale=factor(p[1]),x=(a[0]-p[0])*scale,y=(a[1]-p[1])*111200
  const u=(b[0]-a[0])*scale,v=(b[1]-a[1])*111200
  const t=Math.max(0,Math.min(1,-(x*u+y*v)/(u*u+v*v||1)))

@@ -1,0 +1,27 @@
+[
+ {
+  "url": "https://avtodor-tr.ru/road/tariffs/",
+  "state": "unavailable",
+  "reason": "HTTP 403"
+ },
+ {
+  "url": "https://whsd.ru/tarifyi-na-proezd/",
+  "state": "unavailable",
+  "reason": "HTTP 503"
+ },
+ {
+  "url": "https://m11-neva.ru/",
+  "sha": "1e8a30fbbc60c0dfeded7b2c92b20201c4aa34f1e843dea471dbc5bd39344023",
+  "state": "review"
+ },
+ {
+  "url": "https://avtodor-tr.ru/upload/iblock/a2d/9ig1ywvudpmvi8i0v2icgc64eqbwzn5x.pdf",
+  "state": "unavailable",
+  "reason": "HTTP 403"
+ },
+ {
+  "url": "https://avtodor-tr.ru/upload/iblock/b40/0dbxelqoqelj4yx3ey7yfieo3odimmkn.pdf",
+  "state": "unavailable",
+  "reason": "HTTP 403"
+ }
+]

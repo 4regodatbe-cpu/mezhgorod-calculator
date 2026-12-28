@@ -7,7 +7,7 @@ r['revision']='PD03.1'
 r['fixedFrom']={'m1':'2026-10-01','m3':'2026-03-02'}
 r['m11']={x['from']+'>'+x['to']+'@'+x['profile']:x['rub'] for x in read('../nationwide-tolls/TARIFF_SELECTION_REGISTER.json')['selected'] if x['road']=='m11-58-679'}
 r['m11Calendar']=read('../nationwide-tolls/source-snapshots/m11/order274-calendar-2026-verified.json')['friSunDates2026']
-r['future']={'year':2027,'statutory':['01-%02d'%i for i in range(1,9)]+['02-23','03-08','05-01','05-09','06-12','11-04'],'order58':['02-22','03-07'],'order274':['02-22'],'transfers':None,'enabled':False}
+r['future']={'year':2027,'statutory':['01-%02d'%i for i in range(1,9)]+['02-23','03-08','05-01','05-09','06-12','11-04'],'order58':['02-22','03-07'],'order274':['02-22'],'transfers':{'01-02':'11-05','01-03':'12-31','02-20':'02-22'},'observed':['05-03','05-10','06-14'],'decree':'1187 2026-09-17','enabled':False}
 (d/'module/tariffs.json').write_text(json.dumps(r,indent=1))
 a=read('sample-nodes.json')['elements']+read('nodes.json')['elements']
 g={n['id']:[n['lon'],n['lat']] for n in a}
@@ -35,3 +35,10 @@ head=read('../../data/tolls/m11/2026-11-02-15-58-category1-no-transponder.json')
 r['head']={'from':head['effectiveFrom'],'north':head['tariffs']['moscow']['solnechnogorsk'],'south':head['tariffs']['solnechnogorsk']['moscow']}
 r['tail']=read('../nationwide-tolls/source-snapshots/m11/2026-09-04-679-684-category1.json')['fares']['pulkovo_access_plus_mainline']
 (d/'module/tariffs.json').write_text(json.dumps(r,indent=1))
+
+net=read('module/networks.json')
+net['coords']={i:h['center'] for h in frames['anchors'] for i in h['osmIds']}
+net['zoneCoords']={h['gate']['id']:[h['gate']['lon'],h['gate']['lat']] for h in z['gates']}
+net['plazas']={'dzok-46':[6761599487,10979205243],'a289':[12787972033,13022464436,13022464435,12439881648,12787971946,12439892927,12806246303,9516280711]}
+net['service']=[354106209]
+(d/'module/networks.json').write_text(json.dumps(net,indent=1))

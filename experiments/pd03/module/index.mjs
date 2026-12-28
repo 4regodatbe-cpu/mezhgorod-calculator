@@ -4,7 +4,8 @@ import {signature,distance,joinChunks} from './geometry.mjs'
 import rates from './tariffs.json' with {type:'json'}
 import anchors from './anchors.json' with {type:'json'}
 import atlas from './gates.json' with {type:'json'}
-const local=new Set([...Object.values(atlas.nodes).flat(),...('10979205243 3717382721 5061777372 5061777334 6257559336 12787972033 13022464436 13022464435 12439881648 12787971946 12439892927 12806246303 9516280711'.split(' '))])
+import net from './networks.json' with {type:'json'}
+const local=new Set(['6257559336',...Object.values(atlas.nodes).flat(),...Object.values(net.plazas).flat().map(String)])
 const nil=reason=>({status:'unknown',totalRub:null,knownRub:null,items:[],issues:[reason]})
 // Ordered exit/entry pairs. Only measured boundaries may close a ticket.
 export function tickets(hits,at,r=rates){
@@ -23,7 +24,7 @@ export function tickets(hits,at,r=rates){
  return out
 }
 export function quote(input,r=rates){
- try{return calculate(input,r)}catch{return nil('malformed_input')}
+ try{return calculate(input,r)}catch(err){if(err instanceof TypeError||err instanceof RangeError)return nil('malformed_input');throw err}
 }
 function calculate(input,r){
  const {line,evidence:e,departureAt:at}=input
@@ -32,12 +33,12 @@ function calculate(input,r){
  const edges=e.parts?joinChunks(e.parts):e.trace
  if(!edges?.length||edges.some(x=>!x.end_node?.type||typeof x.toll!=='boolean'))return nil('trace_required')
  const issues=new Set(e.unresolved??[]),fixed=[],north=[],zones=[],seen=new Set()
- const corridor=corridors(edges,r,day.date,issues)
+ const corridor=corridors(edges,r,day.date,issues,line)
  fixed.push(...corridor.items)
  let cursor=0,m=0,truckOnly=true,service=false
  for(const [i,x] of edges.entries()){
   const id=String(x.end_node.node_id)
-  if(x.way_id==354106209||id==='3598837931'){issues.add('service_lane:339');service=true}
+  if(net.service.includes(Number(x.way_id))||id==='3598837931'){issues.add('service_lane:339');service=true}
   if(!['toll_booth','toll_gantry'].includes(x.end_node.type))continue
   if(corridor.covered.has(Number(id))){truckOnly=false;continue}
   const a=anchors[id]
@@ -60,11 +61,8 @@ function calculate(input,r){
   else north.push({point:k,m,i,node:id})
  }
  if(zones.length)issues.add('zsd_cash_scope:'+zones.join('>'))
- const other=e.other??[]
- if(other.some(x=>fixed.some(y=>y.key===x.product)))return nil("duplicate_component")
- if(new Set(other.map(x=>x.product)).size!==other.length)return nil('duplicate_component')
- if(north.length&&other.some(x=>x.product.startsWith('m11-'))||zones.length&&other.some(x=>x.product==='zsd'))return nil('overlapping_scope')
- const candidate=[]
+ const candidate=[],other=e.other??[]
+ if(other.length)return nil('external_scope_not_validated')
  if(north.length){
   // Head lane alone does not establish a p58 transaction. Keep hypothetical amounts separate.
   const path=north.map((h,i)=>({...h,entry:i%2===0,point:h.point==='head'?'p58':h.point}))
@@ -100,10 +98,14 @@ function calculate(input,r){
  if(q.status==='unknown'&&q.issues[0]!=='no_proof')return q
  if(e.complete!==true)issues.add('incomplete_coverage')
  if(e.disputed)issues.add('external_conflict')
+ for(const [key,ids] of Object.entries(net.plazas)){
+  if(edges.some(x=>ids.includes(Number(x.end_node.node_id)))&&!q.items.some(x=>key==='a289'?x.id.startsWith('A289/'):x.key===key))issues.add('unresolved:'+key)
+ }
  if(e.free&&!clean)issues.add('free_conflict')
  for(const reason of q.issues)if(reason!=='no_proof')issues.add(reason)
  const items=[...q.items.filter(x=>!(service&&x.key==='339')),...fixed]
  if(!items.length&&!issues.size)return q
+ if(q.status==='free'&&fixed.length)issues.add('free_conflict')
  const sum=items.reduce((v,x)=>v+x.rub,0)
  if(items.some(x=>!Number.isSafeInteger(x.rub)||x.rub<=0)||!Number.isSafeInteger(sum))return nil('invalid_price')
  if(!items.length)return {...nil([...issues].join(',')),candidate}
@@ -114,4 +116,11 @@ export function select(mode,input,legacy,r){
  if(mode==='shadow')return {primary:legacy(),candidate:quote(input,r)}
  if(mode==='pd03')return quote(input,r)
  throw Error('Unsupported mode')
+}
+export function calendar2027(date,r=rates){
+ const c=r.future
+ if(!/^2027-\d\d-\d\d$/.test(date)||!Number.isFinite(Date.parse(date))||new Date(date).toISOString().slice(0,10)!==date)return null
+ const md=date.slice(5),holiday=c.statutory.includes(md)
+ const rest=holiday||Object.values(c.transfers).includes(md)||c.observed.includes(md)||(!Object.hasOwn(c.transfers,md)&&[0,6].includes(new Date(date).getUTCDay()))
+ return {holiday,rest,order58:c.order58.includes(md),order274:c.order274.includes(md),pricingEnabled:c.enabled}
 }
