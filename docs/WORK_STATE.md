@@ -1234,3 +1234,4 @@ Git push CLI без авторизации: использовать сущес�
 
 [Предыдущий handoff целиком, точные исходные байты](WORK_STATE_HISTORY_2026-10-24.md) — история, не текущие NEXT. [Подробный append-only журнал](../experiments/road-ref-boundaries/WORK_LOG.md). [Сверка статусов](checkpoints/2026-10-24-settlement-status-reconciliation-DONE.md).
 Незавершённый эксперимент [ПД-03](checkpoints/2026-12-28-pd03-STARTED.md)
+ПД-03. [Испытания](checkpoints/2026-12-28-pd03-TESTED.md) и [отчёт](../experiments/pd03/PD-03.md). 98/126. Приёмка открыта, интеграция не разрешена.
