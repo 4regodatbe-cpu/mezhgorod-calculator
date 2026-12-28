@@ -1,0 +1,83 @@
+{
+ "node": "v24.24.0",
+ "runs": 40,
+ "rows": [
+  {
+   "key": "01-fast",
+   "points": 1862,
+   "msP50": 1.25,
+   "msP95": 9.67,
+   "msMax": 13.26,
+   "cpuMsMean": 3.41,
+   "heapDeltaMiB": 2.06,
+   "rssDeltaMiB": 2.13,
+   "processRSSMiB": 50.46
+  },
+  {
+   "key": "04-fast",
+   "points": 1846,
+   "msP50": 1.21,
+   "msP95": 3.9,
+   "msMax": 12.22,
+   "cpuMsMean": 2.15,
+   "heapDeltaMiB": 2.09,
+   "rssDeltaMiB": 0.59,
+   "processRSSMiB": 51.67
+  },
+  {
+   "key": "14-fast",
+   "points": 3075,
+   "msP50": 1.68,
+   "msP95": 4.56,
+   "msMax": 8.47,
+   "cpuMsMean": 2.37,
+   "heapDeltaMiB": 3.86,
+   "rssDeltaMiB": 0.38,
+   "processRSSMiB": 55.86
+  },
+  {
+   "key": "05-fast",
+   "points": 5456,
+   "msP50": 3.9,
+   "msP95": 18.28,
+   "msMax": 22.93,
+   "cpuMsMean": 6.62,
+   "heapDeltaMiB": 6.2,
+   "rssDeltaMiB": 3.37,
+   "processRSSMiB": 62.16
+  },
+  {
+   "key": "06-fast",
+   "points": 9632,
+   "msP50": 6.39,
+   "msP95": 17.71,
+   "msMax": 49.87,
+   "cpuMsMean": 8.71,
+   "heapDeltaMiB": 11.4,
+   "rssDeltaMiB": 2.38,
+   "processRSSMiB": 76.71
+  },
+  {
+   "key": "07-fast",
+   "points": 12647,
+   "msP50": 8.2,
+   "msP95": 11.33,
+   "msMax": 16.79,
+   "cpuMsMean": 8.84,
+   "heapDeltaMiB": 13.05,
+   "rssDeltaMiB": 6.08,
+   "processRSSMiB": 82.04
+  },
+  {
+   "key": "06-avoid",
+   "points": 10002,
+   "msP50": 24.76,
+   "msP95": 38.2,
+   "msMax": 56.57,
+   "cpuMsMean": 26.35,
+   "heapDeltaMiB": 17.49,
+   "rssDeltaMiB": 2.88,
+   "processRSSMiB": 99.46
+  }
+ ]
+}

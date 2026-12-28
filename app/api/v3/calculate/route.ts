@@ -1,3 +1,4 @@
+import { zoneMileage } from "@/lib/v3-calculation/zone-mileage";
 import { inCrimea } from "@/lib/crimea-geography";
 import { crimeaLandFallbackPositions, crimeaLandMileage, crimeaLandPositions } from "@/lib/v3-calculation/crimea-land-mode";
 import { splitRouteByTerritory } from "@/lib/special-territory-geometry";
@@ -111,7 +112,7 @@ export async function POST(request: NextRequest) {
             ? value.map(segment => typeof segment === "string" ? segment.replace(/(?:\s*[·:—-]\s*)?Стоимость не подтверждена\.?/i, "").trim() : segment).filter(Boolean)
             : value]))
         : null;
-      return {...summary, ...(publicTolls ? {tolls:publicTolls} : {}), ...(!yandexEstimate && tollEstimate ? {tollEstimate} : {}), pricingByVehicle:Object.fromEntries(VEHICLES.map(vehicle=>[vehicle,calculateRoutePricing({
+      return {...summary, zoneMileage:zoneMileage(territorySplit, trip.meters/1000), ...(publicTolls ? {tolls:publicTolls} : {}), ...(!yandexEstimate && tollEstimate ? {tollEstimate} : {}), pricingByVehicle:Object.fromEntries(VEHICLES.map(vehicle=>[vehicle,calculateRoutePricing({
         from:from.label,to:to.label,vehicle,mode,normalRateOverrides,specialRateOverrides,multiplier:body.multiplier,
         legs:[{from:from.label,to:to.label,distanceKm:trip.meters/1000,crimeaKm:mileage?.crimeaKm,territorySplit:mileage ? {...territorySplit, ordinaryKm:mileage.ordinaryKm + mileage.crimeaKm, specialKm:mileage.specialKm} : territorySplit}],
       })]))};

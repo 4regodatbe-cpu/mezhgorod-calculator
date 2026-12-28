@@ -1,0 +1,43 @@
+{
+ "fast": {
+  "count": 28,
+  "lines": 28,
+  "oldNumeric": 24,
+  "newNumeric": 26,
+  "paired": 23,
+  "match": 22
+ },
+ "main": {
+  "count": 70,
+  "lines": 66,
+  "oldNumeric": 42,
+  "newNumeric": 68,
+  "paired": 41,
+  "match": 40
+ },
+ "holdout": {
+  "count": 12,
+  "lines": 12,
+  "oldNumeric": 10,
+  "newNumeric": 12,
+  "paired": 10,
+  "match": 10
+ },
+ "all": {
+  "count": 82,
+  "lines": 78,
+  "oldNumeric": 52,
+  "newNumeric": 80,
+  "paired": 51,
+  "match": 50
+ },
+ "comparable": {
+  "count": 70,
+  "lines": 70,
+  "oldNumeric": 52,
+  "newNumeric": 68,
+  "paired": 51,
+  "match": 50
+ },
+ "maeVsLegacy": 5.098039215686274
+}

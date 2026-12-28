@@ -1,3 +1,23 @@
+ПД-02 LOCAL · [REPORT](checkpoints/2026-12-28-pd02-REPORT.md)
+
+ПД-02 LOCAL · [VERIFIED-CANDIDATE](checkpoints/2026-12-28-pd02-VERIFIED-CANDIDATE.md)
+
+ПД-02 LOCAL · [HOLDOUT](checkpoints/2026-12-28-pd02-HOLDOUT.md)
+
+ПД-02 LOCAL · [ENGINE](checkpoints/2026-12-28-pd02-ENGINE.md)
+
+ПД-02 LOCAL · [GEOMETRY](checkpoints/2026-12-28-pd02-GEOMETRY.md)
+
+ПД-02 LOCAL · [BASELINE](checkpoints/2026-12-28-pd02-BASELINE.md)
+
+ПД-02 LOCAL · [STARTED](checkpoints/2026-12-28-pd02-STARTED.md)
+
+# П-05.8 — LOCAL, без публикации
+
+Добавлен zoneMileage по геометрии отдельного маршрута; изолированный кандидат codex/p058-zone-mileage. Сравнение API и ограничения: [checkpoint](checkpoints/2026-12-25-p058-DONE.md). Изменение Production и Android не разрешено, портальная интеграция хранится отдельно.
+
+---
+
 # Локальный кандидат — Севастополь → Краснодар (20.11.2026)
 
 Исправлен выбор маршрута с повторным пересечением Крыма. [Диагностика и проверка](checkpoints/2026-11-20-sevastopol-krasnodar-route.md).
@@ -1213,3 +1233,4 @@ B10 V2 compare recovery начат отдельным [STARTED](checkpoints/2026
 Git push CLI без авторизации: использовать существующий GitHub connector, non-force expected_sha и exact tree readback. Секреты/credentials не извлекать. Для UTF-8 log tree entries читать bytes.decode, не read_text (CR/CRLF); workflow вне sparse — git add --sparse, exact path/blob check. Сохранять каждый малый завершённый блок до следующего; STARTED перед долгим run; не требовать «дальше» после каждого блока.
 
 [Предыдущий handoff целиком, точные исходные байты](WORK_STATE_HISTORY_2026-10-24.md) — история, не текущие NEXT. [Подробный append-only журнал](../experiments/road-ref-boundaries/WORK_LOG.md). [Сверка статусов](checkpoints/2026-10-24-settlement-status-reconciliation-DONE.md).
+Незавершённый эксперимент [ПД-03](checkpoints/2026-12-28-pd03-STARTED.md)
