@@ -1,3 +1,5 @@
+ПД-05 · 29.12.2026 · [Контракт shadow и контроль](../experiments/pd05/README.md) · только стенд, без интеграции.
+
 ПД-04 · 29.12.2026 · [Проверка e92b6553](../experiments/pd04/README.md) · 116/126 и 12/24, приёмка не пройдена.
 
 ПД-02 LOCAL · [REPORT](checkpoints/2026-12-28-pd02-REPORT.md)
