@@ -11,7 +11,8 @@ const json=p=>JSON.parse(p.endsWith('.gz')?gunzipSync(fs.readFileSync(p)):fs.rea
 const root='../nationwide-tolls/source-snapshots/systemic-road-audit-2026-10-15/runs/'
 const profileRun=process.argv.includes('--bench')
 const fresh=process.argv.includes('--fresh')
-const list=fresh?json('hold.json'):json('../pd03/sample.json').concat(json('../pd03/hold.json'))
+const blind=process.argv.includes('--blind')
+const list=blind?json('../pd05/hold.json'):fresh?json('hold.json'):json('../pd03/sample.json').concat(json('../pd03/hold.json'))
 const rows=[],seen=new Set(),cost=[]
 function check(name,input){
  const sha=input.evidence.sha
@@ -45,7 +46,7 @@ for(const {name,sha} of list){
  const input={line,category:1,payment:'base',departureAt,evidence:{sha,departureAt,trace,complete:true,mixedWithin12h:true,free:trace.every(x=>!x.toll),seconds:r.seconds}}
  check(name,input)
 }
-if(!fresh){
+if(!fresh&&!blind){
  process.chdir('../pd02')
 const raw=json('pd01/route-7.json.gz')
 function fragments(calls){
@@ -86,9 +87,9 @@ for(const file of fs.readdirSync('pd01/geo').sort()){
 }
 process.chdir('../pd04')
 }
-assert.equal(rows.length,fresh?24:126)
+assert.equal(rows.length,fresh||blind?24:126)
 const metrics={count:rows.length,before:rows.filter(x=>x.before!=null).length,after:rows.filter(x=>x.rub!=null).length,states:Object.fromEntries(Object.entries(Object.groupBy(rows,x=>x.state)).map(([k,v])=>[k,v.length]))}
-if(!fresh){
+if(!fresh&&!blind){
  const checks=json('../pd03/validation.json')
  for(const v of checks)assert.equal(rows[v.row-1].rub,v.expected)
  const old=json('../pd03/after.json').concat(json('../pd03/hold.json'))
@@ -97,7 +98,7 @@ if(!fresh){
 cost.sort((a,b)=>a-b)
 if(profileRun)console.log(cost[Math.floor(cost.length/2)],cost[Math.floor(cost.length*.95)],process.resourceUsage().maxRSS)
 console.log(metrics)
-fs.writeFileSync(fresh?'/tmp/fresh04.json':'/tmp/core04.json',JSON.stringify(rows))
+fs.writeFileSync(blind?'/tmp/blind05.json':fresh?'/tmp/fresh04.json':'/tmp/core04.json',JSON.stringify(rows))
 if(fresh){
  const reverse=rows.find(x=>x.name==='single-ckad-rostov-to-dmitrov')
  assert.equal(reverse.rub,null)

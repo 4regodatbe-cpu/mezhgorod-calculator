@@ -61,7 +61,8 @@ function resolve(input,edges,previous){
  const to11=[...west,2947490866,11078697997,8120716329,11078819010]
  const to4=[a,b,11072845296,8513080398,8238636581,10782061694,11082694637,11072842067,8109476236,10782082604]
  const ck=(from,to,nodes)=>{
-  if(has(...nodes))add('ckad',rates.ckad[rates.points[from]][rates.points[to]],nodes)
+  const first=gates.findIndex(x=>id(x)===nodes[0])
+  if(first>=0&&nodes.every((n,i)=>id(gates[first+i]??{end_node:{}})===n)&&has(...nodes))add('ckad',rates.ckad[rates.points[from]][rates.points[to]],nodes)
  }
  if(seq(1382748926,689903688,1186979090,1417003429,1051304965))ck(3,11,to4)
  else if(seq(1382748926,689903688,934673528,289461255))ck(3,5,[a,b])
@@ -84,7 +85,8 @@ function resolve(input,edges,previous){
   else if(seq(721839717,165031082,355755817,151490260)&&has(first,1766158781))add('zsd',rates.zone*(kad?3:2),[first,1766158781])
   else if(seq(224933669,143207558,86983543,396914309)&&[1766158809,1766158812].some(n=>has(first,n)))extra.push('zsd_lane_no_cash_card')
  }
- const fromM=seq(819500020,319360670,1270188032)&&has(7171625012)
+ const mkad=edges.some((x,i)=>x.way_id===1198418227&&x.toll&&edges[i-1]?.way_id===319076792&&!edges[i-1].toll&&edges[i-2]?.way_id===243293417)
+ const fromM=(seq(819500020,319360670,1270188032)||(mkad&&seq(156283302,1198418227,319360670,1270188032)))&&has(7171625012)
  const fromC=seq(1193561166,954011576,1270188032)&&has(8087316065)
  const exits=[
   [4348992195,545,351495566,351495551],[11188803093,214,766468435,1205157519],
@@ -92,30 +94,31 @@ function resolve(input,edges,previous){
   [6588472831,147,1307036920,900434333],[2492861246,679,1395997597,241668043]
  ]
  const entry=fromM?7171625012:8087316065
- const match=exits.filter(([node,,way,out])=>seq(1270188032,way,out)&&has(entry,node))
+ const match=exits.filter(([node,,way,out])=>(seq(1270188032,way,out)||(node===5709360884&&seq(1270188032,way,780900344,600416296,317955178,1169135136)))&&has(entry,node))
  if(fromM!==fromC&&match.length===1){
   const [node,km]=match[0],i=edges.findIndex(x=>id(x)===entry),j=edges.findIndex(x=>id(x)===node)
   const mid=edges.slice(i+1,j).filter(booth).map(id)
   const direct=i<j&&!mid.length
-  const split=i<j&&km===679&&mid.join()==='4348128722,4348128721'&&
-    has(entry,...mid,node)&&seq(1270188032,436980132,436980129,416552263,436980131,436980130,1395997597)&&
+  const split=i<j&&[545,679].includes(km)&&mid.join()==='4348128722,4348128721'&&
+    has(entry,...mid,node)&&seq(1270188032,436980132,436980129,416552263,436980131,436980130,match[0][2])&&
     edges.slice(i+1,j).some(x=>!x.toll&&x.names?.includes('А-122'))
   const key='p58>p'+km
   const charge=t=>tickets([{point:'p58',entry:true,m:0},{point:'p'+km,entry:false,m:1}],t)?.[0].rub
   const head=t=>headFare(fromM?'moscow':'tskad','solnechnogorsk',t)?.rub
   const time=e.headExitAt&&Date.parse(e.headExitAt)
   const window=fn=>time>=start&&(!Number.isFinite(end)||time<=end)?fn(e.headExitAt):time==null?stable(start,end,fn):null
-  const main=window(charge),amount=window(head)
+  const main=stable(start,end,charge),amount=window(head)
   if(split){
-   const parts=['p58>p444','p444>p679'].map(k=>stable(start,end,t=>{
+   const parts=['p58>p444','p444>p'+km].map(k=>stable(start,end,t=>{
     const [a,b]=k.split('>')
     return tickets([{point:a,entry:true,m:0},{point:b,entry:false,m:1}],t)?.[0].rub
    }))
    if(parts.every(Boolean)&&amount&&!previous.items.some(x=>x.key.startsWith('p'))){
     add('p58>p444',parts[0],[mid[0]])
-    add('p444>p679',parts[1],[mid[1]])
+    add('p444>p'+km,parts[1],[mid[1]])
     add('m11-head',amount,[entry])
-    add('m11-tail',base.tail,[node])
+    if(km===679)add('m11-tail',base.tail,[node])
+    else used.add(node)
     done.add('m11_unpaired_or_unmapped');done.add('m11_boundary')
    }else extra.push('separate_ticket_windows')
   }else if(direct&&main&&amount){
@@ -156,9 +159,9 @@ export function quote(input){
   const seq=trace.map(x=>Number(x.way_id))
   const z=trace.filter(x=>booth(x)&&id(x)===7171625012&&x.way_id==319360670)
   const pos=seq.indexOf(319360670)
-  if(z.length===1&&seq.slice(0,pos).includes(819500020)&&seq.slice(pos).includes(1270188032)&&seq.slice(pos).includes(241668043)&&trace.some(x=>booth(x)&&id(x)===2492861246)&&
+  if(z.length===1&&seq.slice(0,pos).includes(819500020)&&seq.slice(pos).includes(1270188032)&&seq.indexOf(241668043,pos)>seq.indexOf(1270188032,pos)&&trace.filter(x=>booth(x)&&id(x)===2492861246).length===1&&trace.findIndex(x=>booth(x)&&id(x)===2492861246)>seq.indexOf(1270188032,pos)&&
      [7171625012,2492861246].every(n=>input.line.some((p,i,l)=>i&&project(l[i-1],p,coords.get(n))[0]<18))){
-   const pay=e.headExitAt&&Date.parse(e.headExitAt)>=Date.parse(input.departureAt)&&Date.parse(e.headExitAt)-Date.parse(input.departureAt)<=48*3600000&&headFare('moscow','solnechnogorsk',e.headExitAt)
+   const pay=(!Number.isFinite(e.seconds)||Date.parse(e.headExitAt)-Date.parse(input.departureAt)<=1000*e.seconds)&&e.headExitAt&&Date.parse(e.headExitAt)>=Date.parse(input.departureAt)&&Date.parse(e.headExitAt)-Date.parse(input.departureAt)<=48*3600000&&headFare('moscow','solnechnogorsk',e.headExitAt)
    if(pay)return {status:'partial',totalRub:null,knownRub:pay.rub,items:[{key:'m11-head',rub:pay.rub}],issues:['remaining_2027_unverified']}
   }
   return nil('network_terms_not_verified_2027')
