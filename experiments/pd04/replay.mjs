@@ -98,3 +98,8 @@ cost.sort((a,b)=>a-b)
 if(profileRun)console.log(cost[Math.floor(cost.length/2)],cost[Math.floor(cost.length*.95)],process.resourceUsage().maxRSS)
 console.log(metrics)
 fs.writeFileSync(fresh?'/tmp/fresh04.json':'/tmp/core04.json',JSON.stringify(rows))
+if(fresh){
+ const reverse=rows.find(x=>x.name==='single-ckad-rostov-to-dmitrov')
+ assert.equal(reverse.rub,null)
+ assert.ok(!reverse.products.some(([key])=>key==='ckad'))
+}

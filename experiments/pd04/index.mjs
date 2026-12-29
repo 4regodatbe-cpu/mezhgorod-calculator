@@ -49,6 +49,13 @@ function resolve(input,edges,previous){
   ids.forEach(i=>used.add(i))
   added.push({key,id:key+'/pd04',rub,verified:false})
  }
+ const fromM7=edges.some((x,i)=>{
+  if(i<2||!x.toll||!x.names?.includes('А-113'))return false
+  const road=edges[i-2],ramp=edges[i-1]
+  return road.names?.includes('М-7')&&!road.toll&&!ramp.toll&&(
+   road.way_id===934470652&&ramp.way_id===791933421&&x.way_id===934470665||
+   road.way_id===289461255&&ramp.way_id===867260756&&x.way_id===867260755)
+ })
  const a=8120716327,b=8120716326
  const west=[8120716325,11070700113,7376960883,8120716328]
  const to11=[...west,2947490866,11078697997,8120716329,11078819010]
@@ -58,8 +65,8 @@ function resolve(input,edges,previous){
  }
  if(seq(1382748926,689903688,1186979090,1417003429,1051304965))ck(3,11,to4)
  else if(seq(1382748926,689903688,934673528,289461255))ck(3,5,[a,b])
- else if(seq(934470665,1193561166,954011576,1270188032))ck(5,1,to11)
- else if(seq(934470665,614587879,1382748917,1455104859))ck(5,3,west)
+ else if(fromM7&&seq(934470665,1193561166,954011576,1270188032))ck(5,1,to11)
+ else if(fromM7&&seq(934470665,614587879,1382748917,1455104859))ck(5,3,west)
  if(seq(1080462756,1080462753,1080462767)&&has(12443433262))add('ckad-vyazemy',rates.vyazemy,[12443433262])
  if(seq(1067836106,374972862)&&has(3109177688,3783549013)&&day?.date>='2026-03-02'){
   const fare=stable(start,end,t=>{
