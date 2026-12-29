@@ -1,0 +1,98 @@
+[
+ {
+  "name": "single-m11-novgorod-to-moscow",
+  "sha": "12900f0b8340244988cae1a2508b953df6c8e0760b4b41ba9bdd5bc2f405989d"
+ },
+ {
+  "name": "single-m11-spb-to-moscow",
+  "sha": "ed4f33054c93c0abb07894ee8488eb93beb9f6c077d053865d5ac89b9b7de613"
+ },
+ {
+  "name": "single-zsd-prim-to-blag",
+  "sha": "cac6b2eb49cf0f1f47025f72c01856c61bad2eb1ca900a6a4eb501cd7d5453b9"
+ },
+ {
+  "name": "single-zsd-prim-to-peterhof",
+  "sha": "6fdf4c34565d78e1abdaa529e8e02bebc59b6ddf64b81afbd8f946ca95fb920b"
+ },
+ {
+  "name": "single-ckad-klin-to-domodedovo",
+  "sha": "47dbebb162e7df13a1df996932d6a599b658d70aa531f0604bfb3c9b75bdd30b"
+ },
+ {
+  "name": "single-ckad-klin-to-ramenskoe",
+  "sha": "5344bd0d60052482aa68f002df36d915e117257447eeb8d5ceba38f1cd2329d4"
+ },
+ {
+  "name": "single-m12-kazan-to-vladimir",
+  "sha": "ce9d2fa834f8902a330b5522c32c896783f0e20f65505ce8b641dd91c21e7d14"
+ },
+ {
+  "name": "single-m12-moscow-to-arzamas",
+  "sha": "b72e0db687f719009cbdae1dba49e7f7821b92e74faa632168a2ec6af784d454"
+ },
+ {
+  "name": "single-m3-maloyaroslavets-to-moscow",
+  "sha": "182d4c30d0b31cd6900f96f55d66a2035c5b5834490967cc05e9498763bdb10c"
+ },
+ {
+  "name": "single-m3-moscow-to-kaluga",
+  "sha": "632457ee0a66ab38d8e404947970bc92fbd24a61345b57d11eed323a6377c898"
+ },
+ {
+  "name": "single-odintsovo-moscow-to-golitsyno",
+  "sha": "34d274c573713ffa4edaa6e147ff763ae30d94da26e4876f321a190fb99e8630"
+ },
+ {
+  "name": "single-odintsovo-moscow-to-kubinka",
+  "sha": "1af3107304ad38ea8f4483e1525a89b33f6933d20f20614f453d4dee646e33de"
+ },
+ {
+  "name": "single-khabarovsk-smidovich-to-knyaze",
+  "sha": "ed09865d1ef3bd078ffbf4d8548356a49fda0ed784fcdc02c6274962bb7a24e3"
+ },
+ {
+  "name": "single-khabarovsk-smidovich-to-nekrasovka",
+  "sha": "e2ec461f71b30330e6b1fb8c1ffded54110f2c3f2ce889a0cf5655c4dd3fe7ba"
+ },
+ {
+  "name": "pair-m11-ckad-novgorod-to-domodedovo",
+  "sha": "eb30e3185d54b2b360ee5a5471a56a378a7c59bfbb1abceefb8b49a69080d6ef"
+ },
+ {
+  "name": "pair-m11-ckad-ramenskoe-to-torzhok",
+  "sha": "c7554af6fe247e2cc6d7391b1e3d7877ee806b513af9ead8a6d4cda682ad6449"
+ },
+ {
+  "name": "pair-m4-a289-taman-to-moscow",
+  "sha": "1ae41bcc05517f05de1d8533aa855cd83a66d32a0368af572481195d15adbf99"
+ },
+ {
+  "name": "pair-m4-a289-taman-to-voronezh",
+  "sha": "da1c24524ef3afbda4815bef538da82ef3a41feeec0b80513cef95cef3815fa5"
+ },
+ {
+  "name": "triple-m11-ckad-m12-arzamas-to-spb",
+  "sha": "5cbc0d9388eaf7a43e03547f63dc5c6d8a8ce653ef3c0925000de125ae1b5a3c"
+ },
+ {
+  "name": "triple-m11-ckad-m12-kazan-to-spb",
+  "sha": "2fb40aaf2e38dd5babb4ad747639560552c19b21352a6acf9af4e594a3f51419"
+ },
+ {
+  "name": "pair-m12-ckad-arzamas-to-domodedovo",
+  "sha": "9ca8fb420d2e5f207fa7b63dcec6a90a342d94733dd82b2e9daa85acc40f62ab"
+ },
+ {
+  "name": "pair-m12-ckad-dmitrov-to-murom",
+  "sha": "95086027c54dac6f75c7370cddc9757e001e6c89b637524132534553150df61d"
+ },
+ {
+  "name": "triple-m4-m11-zsd-domodedovo-to-sest",
+  "sha": "ec6204b1f30a46e81ed66e679a7c01c30a33ee15c9a0239e4a0512a38787178a"
+ },
+ {
+  "name": "triple-m4-m11-zsd-krasnodar-to-prim",
+  "sha": "32eca77a0e544d2d30d1a38756aab90068d669ee5edc2597662843b708ff0999"
+ }
+]
