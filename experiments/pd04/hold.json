@@ -1,0 +1,98 @@
+[
+ {
+  "name": "single-m11-tver-to-spb",
+  "sha": "6e24e13db2ac653325e029c61efacd13a901fc3806fc15b25f93f1e966159e6a"
+ },
+ {
+  "name": "single-m11-tver-to-moscow",
+  "sha": "fb2a0a6b15b566f19bd9d4e4ba11f8df98cd8b80f1e2e44455f7b24fa68c2cbd"
+ },
+ {
+  "name": "single-zsd-sest-to-pushkin",
+  "sha": "2dd54bc4879e003d3993bf2daf5f5f2f020b62bf6bb7d4a5489b0ef4ba77d718"
+ },
+ {
+  "name": "single-zsd-sest-to-peterhof",
+  "sha": "c133135fffee0bcfe9058c6fffbf48318591a686b1fc910280c095f23a702932"
+ },
+ {
+  "name": "single-ckad-rostov-to-dmitrov",
+  "sha": "d917f941bb78f05a021e829c35b446db3bf006cc1800fb7a4678bb2a0f92ad4b"
+ },
+ {
+  "name": "single-ckad-ramenskoe-to-klin",
+  "sha": "d3b120d33e2e397de920253b4149492b7ce40e394b4c71086bc2749988efa9da"
+ },
+ {
+  "name": "single-m12-vladimir-to-kazan",
+  "sha": "65f7b69691d18c7d0ad7ce51f7d6b3831313d6701e6148271234f2675e0373bc"
+ },
+ {
+  "name": "single-m12-murom-to-kazan",
+  "sha": "4a1c81b95c6076ef40f1c802f0b25357c87c96b23e0908d8c5e9212f2c8b5804"
+ },
+ {
+  "name": "single-m3-obninsk-to-moscow",
+  "sha": "ab5f9094928ee26011e3b2d64b60eeddcf554969c7c59132d9dabffaa6aaa0a1"
+ },
+ {
+  "name": "single-m3-obninsk-to-kaluga",
+  "sha": "9f61df7f1119ed00feaaaa7adedb9f0e1e6e1325d581567f791919afd72abc99"
+ },
+ {
+  "name": "single-odintsovo-zvenigorod-to-moscow",
+  "sha": "dd18c592a259a77171613d3228d567700d0251744473b9b5065c0e9b924c18d7"
+ },
+ {
+  "name": "single-odintsovo-rublevo-to-golitsyno",
+  "sha": "cec9a6c17c42761342fcfa163654e5cde3915062b34b8895a21ff58d126fdc21"
+ },
+ {
+  "name": "single-khabarovsk-vyazemsky-to-smidovich",
+  "sha": "0ab44c92670f512825a90d2c1d5f02fd5cc9a7cedcd8f09300b451d9a6884874"
+ },
+ {
+  "name": "single-khabarovsk-vyazemsky-to-khabarovsk",
+  "sha": "e4aae64436c81ce8d690bd9cf6c4454c9bb1b48e8fe21ac7bd9b09137d1e1bba"
+ },
+ {
+  "name": "pair-m11-ckad-tver-to-noginsk",
+  "sha": "af0e8fc9589a606f2a0c8509b049f2676fb0b02b54fe10cb76e0754ba6f84e20"
+ },
+ {
+  "name": "pair-m11-ckad-torzhok-to-ramenskoe",
+  "sha": "a9a8eb6f6c5a17d79d45c0dda3a783600713736d2d2507eef40bf36ebe7f66d9"
+ },
+ {
+  "name": "pair-m4-a289-voronezh-to-taman",
+  "sha": "0cad6a26abfb64cc2a92a66d71144ce659d7e8726c5d422bbc57fa048fb41da1"
+ },
+ {
+  "name": "pair-m4-a289-voronezh-to-anapa",
+  "sha": "36c63cc16c8d777c081bd420422dd6cf73395f245a92e906dc3783522170be34"
+ },
+ {
+  "name": "triple-m11-ckad-m12-vladimir-to-novgorod",
+  "sha": "d8fec31fb4b3b15ca9a6e524edbdc58d9d5b960cb49877d72999d5b5209cc9a5"
+ },
+ {
+  "name": "triple-m11-ckad-m12-tver-to-murom",
+  "sha": "f42d7ac248cf249301bb2e9c023bc3b1d35c78ea4a54fcaab987b24d8c2f8f88"
+ },
+ {
+  "name": "pair-m12-ckad-vladimir-to-klin",
+  "sha": "f536a0f25d81b070d80202940ee59e8f219b7d2a89123fb94e69af7488017d4f"
+ },
+ {
+  "name": "pair-m12-ckad-murom-to-dmitrov",
+  "sha": "3c8a3abb7e72095dfce033fe45ae4e8aeb4a432f543a294beea563451be848b0"
+ },
+ {
+  "name": "triple-m4-m11-zsd-voronezh-to-prim",
+  "sha": "186868645168dec8fedf9872a59b8f9baefc88b18c041164496e8020b172f7ed"
+ },
+ {
+  "name": "triple-m4-m11-zsd-sest-to-rostov",
+  "sha": "8d0b588f7e900a63a10962ebf07d7f98f993064ea664c65106edcb64c9ca5077"
+ }
+]
